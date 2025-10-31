@@ -39,7 +39,6 @@
     fetch("https://jsonplaceholder.typicode.com/posts")
       .then(response => response.json())
       .then(posts => {
-        console.log("Pobrano listę postów", posts);
 
         let html = "<h2>Lista postów</h2>";
         posts.forEach(post => {
