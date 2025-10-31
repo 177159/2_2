@@ -18,6 +18,7 @@
   cw1.addEventListener("click", function() {
 
     answer.innerHTML = "<p>Loading...</p>"
+    alert("Loading");
 
     if (cw1Input.value.length != 0) {
       fetch("https://jsonplaceholder.typicode.com/posts/" + cw1Input.value)
