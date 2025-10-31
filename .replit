@@ -1,11 +1,13 @@
 entrypoint = "index.html"
 
 hidden = [".config"]
-modules = ["nodejs-20", "web", "python-3.11"]
+
+modules = ["web", "python-3.11"]
 
 
 [nix]
-channel = "stable-25_05"
+
+channel = "stable-23_11"
 
 
 [deployment]
@@ -56,17 +58,16 @@ waitForPort = 5000
 
 outputType = "webview"
 
+
 [[ports]]
+
 localPort = 5000
+
 externalPort = 80
 
+
 [[ports]]
+
 localPort = 40667
+
 externalPort = 3000
-
-[[ports]]
-localPort = 41723
-externalPort = 3001
-
-[agent]
-expertMode = true
